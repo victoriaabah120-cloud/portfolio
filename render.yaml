@@ -1,0 +1,28 @@
+# Render blueprint for a static site.
+# Docs: https://render.com/docs/blueprint-spec
+#
+# The rewrite rule sends every path to index.html so client-side routing and
+# direct links never 404 on a static host. This site is a single page, but the
+# rule keeps it correct if more routes are added later.
+services:
+  - type: web
+    name: victoria-abah-portfolio
+    runtime: static
+    plan: free
+    buildCommand: npm ci && npm run build
+    staticPublishPath: ./dist
+    pullRequestPreviewsEnabled: true
+    routes:
+      - type: rewrite
+        source: /*
+        destination: /index.html
+    headers:
+      - path: /assets/*
+        name: Cache-Control
+        value: public, max-age=31536000, immutable
+      - path: /index.html
+        name: Cache-Control
+        value: public, max-age=0, must-revalidate
+    envVars:
+      - key: NODE_VERSION
+        value: 20.18.0

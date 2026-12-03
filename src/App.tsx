@@ -1,0 +1,43 @@
+import { About } from './components/About'
+import { Background } from './components/Background'
+import { Contact } from './components/Contact'
+import { Development, Experience } from './components/Experience'
+import { Footer } from './components/Footer'
+import { Hero } from './components/Hero'
+import { Nav } from './components/Nav'
+import { Projects } from './components/Projects'
+import { Skills } from './components/Skills'
+import { useReveal } from './hooks/useReveal'
+
+export default function App() {
+  useReveal()
+
+  return (
+    <>
+      <Background />
+      <Nav />
+      <main id="main">
+        <Hero />
+        <div className="shell">
+          <div className="rule" aria-hidden />
+        </div>
+        <About />
+        <div className="shell">
+          <div className="rule" aria-hidden />
+        </div>
+        <Skills />
+        <div className="shell">
+          <div className="rule" aria-hidden />
+        </div>
+        <Projects />
+        <div className="shell">
+          <div className="rule" aria-hidden />
+        </div>
+        <Experience />
+        <Development />
+        <Contact />
+      </main>
+      <Footer />
+    </>
+  )
+}
