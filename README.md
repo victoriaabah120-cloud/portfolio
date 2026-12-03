@@ -4,7 +4,7 @@ A personal portfolio for **Victoria Abah**, AI Engineer and Python Developer, bu
 React, Vite, TypeScript and Tailwind CSS.
 
 Live sections: Hero, About, Technical Skills, Featured Projects, Engineering Experience,
-Professional Development, Contact, Footer.
+Professional Development, Education, Contact, Footer.
 
 ---
 
@@ -60,6 +60,7 @@ services are needed — the site is fully static.
         ├── Projects.tsx        # featured project + two cards
         ├── ProjectVisual.tsx   # screenshot frame and terminal mock
         ├── Experience.tsx      # engineering experience + fellowship
+        ├── Education.tsx       # secondary education and examinations
         ├── Contact.tsx         # LinkedIn, GitHub, email placeholder
         ├── Footer.tsx
         ├── Background.tsx      # fixed aurora + grid + grain layer
@@ -77,7 +78,8 @@ technology, link or status label without touching component code.
    `your.email@example.com` (a reserved documentation address, not a real inbox).
 2. **Portrait** — `public/assets/profile.jpg` and `profile.webp`. Keep roughly a 4:5
    aspect ratio. Both files must be replaced so browsers that pick WebP do not show the
-   old photo.
+   old photo. File names, alt text, and intrinsic size are read from the `portrait`
+   object in `src/data/content.ts`, so swapping the photo needs no component changes.
 
 Also worth checking:
 
@@ -137,6 +139,9 @@ Notes on how claims were kept honest:
 - **Engineering Experience** explicitly states it is project experience, not employment.
 - **Professional Development** mentions the Learn2Earn NG fellowship and makes no
   certificate claims.
+- **Education** records The Livingstone Academy, secondary school education completed in
+  2026, with WAEC and NECO listed as examinations taken. No grades, awards or
+  distinctions are claimed.
 - Project screenshots are fresh captures of the two deployed applications, not mockups.
 
 If any repository changes, update `src/data/content.ts` to match.
@@ -173,6 +178,8 @@ If any repository changes, update `src/data/content.ts` to match.
 - Section anchors scroll to the correct section with the sticky header accounted for.
 - The mobile menu opens, closes, locks scroll and returns focus flow correctly.
 - No console errors, no failed network requests.
+- Every section in the navigation and in the page order exists: Home, About, Skills,
+  Projects, Experience, Professional Development, Education, Contact.
 - axe-core accessibility audit: 0 violations (desktop and mobile).
 
 ---

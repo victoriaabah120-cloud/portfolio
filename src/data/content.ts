@@ -18,6 +18,18 @@ export const site = {
     'I build AI-powered applications and practical software solutions — Python and FastAPI services on the backend, React interfaces on the front, and large language models wired in where they genuinely help people get work done.',
 } as const
 
+/**
+ * Hero portrait. Replace the two files in public/assets/ with your own photo
+ * (roughly a 4:5 crop, same file names) and nothing else needs to change.
+ */
+export const portrait = {
+  webp: '/assets/profile.webp',
+  jpg: '/assets/profile.jpg',
+  alt: 'Portrait of Victoria Abah',
+  width: 819,
+  height: 1024,
+} as const
+
 export type Project = {
   slug: string
   name: string
@@ -218,7 +230,17 @@ export const development = {
   ],
 } as const
 
+export const education = {
+  institution: 'The Livingstone Academy',
+  qualification: 'Secondary School Education',
+  completion: '2026',
+  examinations: ['WAEC', 'NECO'],
+  summary:
+    'I completed my secondary school education at The Livingstone Academy in 2026 and sat both the WAEC and NECO examinations. School ran alongside the programming I was teaching myself, and the applications on this site were built in that same period: study in the day, working software at night.',
+} as const
+
 export const navItems = [
+  { id: 'top', label: 'Home' },
   { id: 'about', label: 'About' },
   { id: 'skills', label: 'Skills' },
   { id: 'projects', label: 'Projects' },

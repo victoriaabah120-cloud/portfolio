@@ -1,4 +1,4 @@
-import { site } from '../data/content'
+import { portrait, site } from '../data/content'
 import { ArrowDown, ArrowUpRight, GitHubIcon, MailIcon, MapPinIcon } from './Icons'
 import { Reveal } from './Reveal'
 
@@ -48,7 +48,7 @@ export function Hero() {
             <Reveal delay={240}>
               <div className="mt-9 flex flex-wrap items-center gap-3">
                 <a href="#projects" className="btn-primary group">
-                  View My Projects
+                  Explore My Projects
                   <ArrowUpRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
                 </a>
                 <a
@@ -58,7 +58,7 @@ export function Hero() {
                   className="btn-ghost"
                 >
                   <GitHubIcon className="h-4 w-4" />
-                  GitHub
+                  View GitHub
                 </a>
                 <a href="#contact" className="btn-quiet group">
                   <MailIcon className="h-4 w-4" />
@@ -99,12 +99,12 @@ export function Hero() {
 
               <figure className="relative overflow-hidden rounded-[1.6rem] border border-white/10 bg-ink-850 shadow-[0_40px_120px_-40px_rgba(0,0,0,0.95)]">
                 <picture>
-                  <source srcSet="/assets/profile.webp" type="image/webp" />
+                  <source srcSet={portrait.webp} type="image/webp" />
                   <img
-                    src="/assets/profile.jpg"
-                    alt={`Portrait of ${site.name}`}
-                    width={819}
-                    height={1024}
+                    src={portrait.jpg}
+                    alt={portrait.alt}
+                    width={portrait.width}
+                    height={portrait.height}
                     className="aspect-[4/5] w-full object-cover object-top"
                     loading="eager"
                     decoding="async"

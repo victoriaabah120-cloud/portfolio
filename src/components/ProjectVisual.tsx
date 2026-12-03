@@ -129,7 +129,7 @@ export function ProjectLinks({ project, compact = false }: { project: Project; c
           rel="noreferrer noopener"
           className="btn-primary group/link px-4 py-2.5 text-[0.8125rem]"
         >
-          Live application
+          View Project
           <ArrowUpRight className="h-3.5 w-3.5 transition-transform duration-300 group-hover/link:translate-x-0.5 group-hover/link:-translate-y-0.5" />
         </a>
       ) : null}
@@ -140,7 +140,7 @@ export function ProjectLinks({ project, compact = false }: { project: Project; c
         className="btn-ghost px-4 py-2.5 text-[0.8125rem]"
       >
         <GitHubIcon className="h-3.5 w-3.5" />
-        Repository
+        View Source Code
       </a>
     </div>
   )
