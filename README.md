@@ -72,14 +72,15 @@ technology, link or status label without touching component code.
 
 ---
 
-## 3. Two things to replace before publishing
+## 3. What to update before publishing
 
-1. **Email address** — `src/data/content.ts` → `site.email` currently reads
-   `your.email@example.com` (a reserved documentation address, not a real inbox).
-2. **Portrait** — `public/assets/profile.jpg` and `profile.webp`. Keep roughly a 4:5
+1. **Portrait** — `public/assets/profile.jpg` and `profile.webp`. Keep roughly a 4:5
    aspect ratio. Both files must be replaced so browsers that pick WebP do not show the
    old photo. File names, alt text, and intrinsic size are read from the `portrait`
    object in `src/data/content.ts`, so swapping the photo needs no component changes.
+2. **Contact email** — `src/data/content.ts` → `site.email` is set to
+   `victoriaabah120@gmail.com`. The Contact section and the footer both link to it with
+   `mailto:`, so changing that one value updates every place the address appears.
 
 Also worth checking:
 

@@ -26,6 +26,14 @@ export function Footer() {
               AI Engineer and Python Developer building AI-powered applications and practical
               software solutions from {site.location}.
             </p>
+
+            <a
+              href={`mailto:${site.email}`}
+              className="mt-4 inline-flex items-center gap-2 text-xs text-haze transition-colors hover:text-accent"
+            >
+              <MailIcon className="h-3.5 w-3.5 shrink-0" />
+              {site.email}
+            </a>
           </div>
 
           <nav aria-label="Footer" className="flex flex-wrap gap-x-8 gap-y-4">

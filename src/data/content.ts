@@ -11,9 +11,7 @@ export const site = {
   location: 'Lagos, Nigeria',
   github: 'https://github.com/victoriaabah120-cloud',
   linkedin: 'https://www.linkedin.com/in/victoriaabah-dev/',
-  // Placeholder: replace with your real professional address before publishing.
-  email: 'your.email@example.com',
-  emailIsPlaceholder: true,
+  email: 'victoriaabah120@gmail.com',
   intro:
     'I build AI-powered applications and practical software solutions — Python and FastAPI services on the backend, React interfaces on the front, and large language models wired in where they genuinely help people get work done.',
 } as const

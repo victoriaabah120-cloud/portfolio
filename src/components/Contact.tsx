@@ -117,7 +117,7 @@ export function Contact() {
                       </button>
                     </div>
                     <p className="mt-2.5 pl-12 text-[0.6875rem] leading-relaxed text-haze/80">
-                      Placeholder address — replace with your professional email before publishing.
+                      Opens your email app with the address already filled in.
                     </p>
                   </div>
                 </Reveal>
