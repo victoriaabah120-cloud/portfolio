@@ -125,7 +125,7 @@ export function Hero() {
                   </div>
                   <span className="inline-flex items-center gap-1.5 rounded-full border border-white/[0.12] bg-ink-950/70 px-2.5 py-1 font-mono text-[0.625rem] text-haze backdrop-blur">
                     <MapPinIcon className="h-3 w-3 text-accent" />
-                    Lagos
+                    Benue State
                   </span>
                 </figcaption>
               </figure>

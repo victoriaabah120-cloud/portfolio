@@ -57,7 +57,7 @@ export function About() {
           <div>
             <Reveal>
               <p className="text-lg leading-[1.8] text-paper/90 sm:text-xl">
-                I&rsquo;m an AI Engineer and Python Developer based in Lagos, Nigeria. My work sits
+                I&rsquo;m an AI Engineer and Python Developer based in Benue State, Nigeria. My work sits
                 where backend engineering meets applied AI: Python and FastAPI services, PostgreSQL
                 and Supabase data models, React interfaces, and large language models integrated in
                 ways that keep working when something upstream fails.

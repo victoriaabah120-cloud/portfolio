@@ -8,7 +8,7 @@ export const site = {
   name: 'Victoria Abah',
   title: 'AI Engineer | Python Developer',
   titleFull: 'AI Engineer | Python Developer | AI-Powered Application Development',
-  location: 'Lagos, Nigeria',
+  location: 'Benue State, Nigeria',
   github: 'https://github.com/victoriaabah120-cloud',
   linkedin: 'https://www.linkedin.com/in/victoriaabah-dev/',
   email: 'victoriaabah120@gmail.com',
