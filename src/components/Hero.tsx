@@ -94,7 +94,7 @@ export function Hero() {
                     alt={portrait.alt}
                     width={portrait.width}
                     height={portrait.height}
-                    className="w-full rounded-[1.75rem] shadow-[0_40px_120px_-40px_rgba(0,0,0,0.95)]"
+                    className="w-full"
                     loading="eager"
                     decoding="async"
                   />

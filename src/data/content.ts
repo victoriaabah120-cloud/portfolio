@@ -17,14 +17,15 @@ export const site = {
 } as const
 
 /**
- * Hero portrait. The files in public/assets/ are square (1:1) with the circular
- * framing, background and glow already baked in, so replacing them with another
- * 1:1 image needs no component changes.
+ * Hero portrait: Victoria's photo, cut into a circle with a soft cyan ring light
+ * and a transparent background, so it sits directly on the page background.
+ * Replace public/assets/profile.webp (alpha) and profile.jpg (same image flattened on the
+ * page colour) with another 1:1 cut-out.
  */
 export const portrait = {
   webp: '/assets/profile.webp',
   jpg: '/assets/profile.jpg',
-  alt: 'Portrait of Victoria Abah inside a glowing cyan circle',
+  alt: 'Portrait of Victoria Abah inside a glowing cyan ring',
   width: 1000,
   height: 1000,
 } as const
