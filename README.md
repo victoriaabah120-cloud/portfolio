@@ -156,9 +156,14 @@ If any repository changes, update `src/data/content.ts` to match.
   with a secondary blue. Defined in `tailwind.config.js` and `src/index.css`.
 - **Typography** — Sora for display, Inter for body, JetBrains Mono for technical labels,
   loaded from Google Fonts with `preconnect` and `display=swap`.
-- **Motion** — a single `IntersectionObserver` drives all scroll reveals; the hero
-  background drifts slowly. Everything is disabled under
-  `prefers-reduced-motion: reduce`.
+- **Motion** — a single `IntersectionObserver` drives the one-off scroll reveals, and a
+  scroll-driven zoom runs on top of it: every section eases from 94% up to full size as
+  it enters, holds while it is on screen, then eases back to 94% as it leaves, with
+  project cards doing the same at a much smaller amplitude (97.5%). The zoom is a CSS
+  `animation-timeline: view()` animation, so the browser runs it off the main thread and
+  it follows scroll speed and direction; `src/hooks/useScrollZoom.ts` is a JavaScript
+  fallback that only runs where view timelines are unsupported. Everything is disabled
+  under `prefers-reduced-motion: reduce`.
 - **Accessibility** — semantic landmarks, one `h1`, skip link, visible focus rings,
   `aria-current` on the active nav item, labelled icon buttons, decorative SVGs marked
   `aria-hidden`, and a mobile menu that is removed from the tab order when closed.
@@ -180,6 +185,10 @@ If any repository changes, update `src/data/content.ts` to match.
 - Section anchors scroll to the correct section with the sticky header accounted for.
 - The mobile menu opens, closes, locks scroll and returns focus flow correctly.
 - No console errors, no failed network requests.
+- Scroll zoom verified from hero to footer at 1440px and 390px: each section reads
+  0.95 while entering, 1.00 when centred and 0.94 when leaving, with no step larger
+  than 0.005 between frames, no horizontal overflow at 320, 360, 390, 834 or 1440px, and
+  no transform at all when `prefers-reduced-motion: reduce` is set.
 - Every section in the navigation and in the page order exists: Home, About, Skills,
   Projects, Experience, Professional Development, Education, Contact.
 - axe-core accessibility audit: 0 violations (desktop and mobile).

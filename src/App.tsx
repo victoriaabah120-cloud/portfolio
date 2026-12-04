@@ -9,9 +9,11 @@ import { Nav } from './components/Nav'
 import { Projects } from './components/Projects'
 import { Skills } from './components/Skills'
 import { useReveal } from './hooks/useReveal'
+import { useScrollZoom } from './hooks/useScrollZoom'
 
 export default function App() {
   useReveal()
+  useScrollZoom()
 
   return (
     <>

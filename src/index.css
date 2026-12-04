@@ -28,6 +28,20 @@
     overflow-x: hidden;
   }
 
+  /* Scroll-progress zoom: the transform itself is written by useScrollZoom. */
+  [data-zoom='on'] {
+    transform-origin: center center;
+    backface-visibility: hidden;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    [data-zoom='on'] {
+      transform: none !important;
+      opacity: 1 !important;
+      will-change: auto;
+    }
+  }
+
   ::selection {
     background-color: rgba(34, 211, 238, 0.26);
     color: #ffffff;
@@ -66,6 +80,68 @@
     }
     ::-webkit-scrollbar-thumb:hover {
       background: #24364b;
+    }
+  }
+}
+
+/* ---------------------------------------------------------------------------
+   Scroll-driven zoom.
+   Sections ease up from 94% to full size as they come in, hold while they are
+   on screen, then ease back down as they leave. Driven by the scroll timeline,
+   so it runs off the main thread and follows scroll speed and direction.
+   --------------------------------------------------------------------------- */
+@keyframes zoom-section {
+  0% {
+    transform: scale(0.94);
+    opacity: 0.9;
+  }
+  26% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  74% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(0.94);
+    opacity: 0.9;
+  }
+}
+
+@keyframes zoom-card {
+  0% {
+    transform: scale(0.975);
+    opacity: 0.96;
+  }
+  32% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  68% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(0.975);
+    opacity: 0.96;
+  }
+}
+
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    main > section {
+      animation: zoom-section linear both;
+      animation-timeline: view();
+      animation-range: cover 0% cover 100%;
+      transform-origin: center center;
+    }
+
+    #projects article {
+      animation: zoom-card linear both;
+      animation-timeline: view();
+      animation-range: cover 12% cover 88%;
+      transform-origin: center center;
     }
   }
 }
