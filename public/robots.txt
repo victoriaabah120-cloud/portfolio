@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://victoriaabah.onrender.com/sitemap.xml
+Sitemap: https://portfolio-bixw.onrender.com/sitemap.xml

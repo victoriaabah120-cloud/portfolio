@@ -85,9 +85,9 @@ technology, link or status label without touching component code.
 
 Also worth checking:
 
-- `index.html` → `link rel="canonical"`, Open Graph image and `sitemap.xml` use
-  `https://victoriaabah.onrender.com/`. Change these to your real domain after the first
-  deploy.
+- `index.html` → `link rel="canonical"`, the Open Graph URL and image, the JSON-LD `url`,
+  `public/sitemap.xml` and `public/robots.txt` all use the live address
+  `https://portfolio-bixw.onrender.com/`. Update them together if the domain changes.
 
 ---
 
