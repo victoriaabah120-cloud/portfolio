@@ -17,15 +17,16 @@ export const site = {
 } as const
 
 /**
- * Hero portrait. Replace the two files in public/assets/ with your own photo
- * (roughly a 4:5 crop, same file names) and nothing else needs to change.
+ * Hero portrait. The files in public/assets/ are square (1:1) with the circular
+ * framing, background and glow already baked in, so replacing them with another
+ * 1:1 image needs no component changes.
  */
 export const portrait = {
   webp: '/assets/profile.webp',
   jpg: '/assets/profile.jpg',
-  alt: 'Portrait of Victoria Abah',
-  width: 819,
-  height: 1024,
+  alt: 'Portrait of Victoria Abah inside a glowing cyan circle',
+  width: 1000,
+  height: 1000,
 } as const
 
 export type Project = {

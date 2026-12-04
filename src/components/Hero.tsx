@@ -86,18 +86,7 @@ export function Hero() {
           {/* ── Portrait ───────────────────────────────────────── */}
           <Reveal delay={220} className="relative">
             <div className="relative mx-auto w-full max-w-[20rem] sm:max-w-[24rem] lg:max-w-[26rem]">
-              {/* Glow */}
-              <div
-                className="absolute -inset-5 rounded-[2.5rem] bg-[radial-gradient(circle_at_30%_20%,rgba(34,211,238,0.22),transparent_60%)] blur-2xl"
-                aria-hidden
-              />
-              {/* Offset ring */}
-              <div
-                className="absolute -inset-2 rounded-[2rem] border border-accent/15"
-                aria-hidden
-              />
-
-              <figure className="relative overflow-hidden rounded-[1.6rem] border border-white/10 bg-ink-850 shadow-[0_40px_120px_-40px_rgba(0,0,0,0.95)]">
+              <figure>
                 <picture>
                   <source srcSet={portrait.webp} type="image/webp" />
                   <img
@@ -105,40 +94,25 @@ export function Hero() {
                     alt={portrait.alt}
                     width={portrait.width}
                     height={portrait.height}
-                    className="aspect-[4/5] w-full object-cover object-top"
+                    className="w-full rounded-[1.75rem] shadow-[0_40px_120px_-40px_rgba(0,0,0,0.95)]"
                     loading="eager"
                     decoding="async"
                   />
                 </picture>
 
-                <div
-                  className="absolute inset-x-0 bottom-0 h-2/5 bg-gradient-to-t from-ink-950 via-ink-950/70 to-transparent"
-                  aria-hidden
-                />
-
-                <figcaption className="absolute inset-x-0 bottom-0 flex items-end justify-between gap-3 p-5">
+                <figcaption className="mt-6 flex items-center justify-center gap-3">
                   <div>
                     <p className="font-display text-sm font-medium text-paper">{site.name}</p>
                     <p className="mt-1 font-mono text-[0.625rem] uppercase tracking-[0.18em] text-accent/90">
                       AI Engineer
                     </p>
                   </div>
-                  <span className="inline-flex items-center gap-1.5 rounded-full border border-white/[0.12] bg-ink-950/70 px-2.5 py-1 font-mono text-[0.625rem] text-haze backdrop-blur">
+                  <span className="inline-flex items-center gap-1.5 rounded-full border border-white/[0.12] bg-ink-950/70 px-2.5 py-1 font-mono text-[0.625rem] text-haze">
                     <MapPinIcon className="h-3 w-3 text-accent" />
                     Benue State
                   </span>
                 </figcaption>
               </figure>
-
-              {/* Corner ticks */}
-              <span
-                className="absolute -left-3 -top-3 h-6 w-6 rounded-tl-lg border-l border-t border-accent/50"
-                aria-hidden
-              />
-              <span
-                className="absolute -bottom-3 -right-3 h-6 w-6 rounded-br-lg border-b border-r border-accent/50"
-                aria-hidden
-              />
             </div>
           </Reveal>
         </div>
