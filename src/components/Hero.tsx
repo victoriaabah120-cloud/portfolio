@@ -86,7 +86,7 @@ export function Hero() {
           {/* ── Portrait ───────────────────────────────────────── */}
           <Reveal delay={220} className="relative">
             <div className="relative mx-auto w-full max-w-[20rem] sm:max-w-[24rem] lg:max-w-[26rem]">
-              <figure>
+              <figure className="relative">
                 <picture>
                   <source srcSet={portrait.webp} type="image/webp" />
                   <img
@@ -112,20 +112,19 @@ export function Hero() {
                     Benue State
                   </span>
                 </figcaption>
+
+                <a
+                  href="#about"
+                  aria-label="Scroll to the About section"
+                  className="absolute bottom-4 left-4 grid h-11 w-11 place-items-center rounded-full border border-white/15 bg-ink-950/55 text-paper backdrop-blur-md transition-colors duration-300 hover:border-accent/50 hover:text-accent focus-visible:border-accent/50 focus-visible:text-accent"
+                >
+                  <ArrowDown className="h-4 w-4" />
+                </a>
               </figure>
             </div>
           </Reveal>
         </div>
 
-        <div className="mt-16 hidden lg:block">
-          <a
-            href="#about"
-            className="inline-flex items-center gap-3 py-1.5 font-mono text-[0.625rem] uppercase tracking-[0.24em] text-haze/80 transition-colors hover:text-accent"
-          >
-            <ArrowDown className="h-3.5 w-3.5 animate-float" />
-            Scroll to explore
-          </a>
-        </div>
       </div>
     </section>
   )
